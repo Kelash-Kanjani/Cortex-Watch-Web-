@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cortex — Master Every Second.</title>
+<meta name="description" content="Cortex. A smartwatch built with the discipline of haute horology and the intelligence of modern machines.">
+
+<!-- Preload hero assets -->
+<link rel="preload" as="image" href="assets/images/hero-01.jpg">
+<link rel="preload" as="image" href="assets/images/hero-02.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Grain / noise overlay -->
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- Cursor glow -->
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- Chronometer scroll progress (signature element) -->
+<div class="chrono" aria-hidden="true">
+  <svg viewBox="0 0 100 100" class="chrono__svg">
+    <circle class="chrono__track" cx="50" cy="50" r="44"/>
+    <circle class="chrono__sweep" cx="50" cy="50" r="44"/>
+    <g class="chrono__ticks"></g>
+  </svg>
+  <span class="chrono__label">00</span>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a href="#hero" class="logo" aria-label="Cortex — home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1"/><line x1="16" y1="16" x2="16" y2="6" stroke="currentColor" stroke-width="1"/><line x1="16" y1="16" x2="22" y2="16" stroke="currentColor" stroke-width="1"/></svg>
+      </span>
+      <span class="logo__word">
+        <span>C</span><span>O</span><span>R</span><span>T</span><span>E</span><span>X</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#craft"><span>Craftsmanship</span></a>
+      <a href="#intelligence"><span>Intelligence</span></a>
+      <a href="#lifestyle"><span>Lifestyle</span></a>
+      <a href="#reserve"><span>Reserve</span></a>
+    </nav>
+
+    <a href="#reserve" class="btn btn--ghost btn--small header-cta">
+      <span>Discover Cortex</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="drawer" id="drawer">
+  <nav class="drawer__nav" aria-label="Mobile">
+    <a href="#craft">Craftsmanship</a>
+    <a href="#intelligence">Intelligence</a>
+    <a href="#lifestyle">Lifestyle</a>
+    <a href="#reserve">Reserve</a>
+  </nav>
+  <a href="#reserve" class="btn btn--gold drawer__cta"><span>Discover Cortex</span></a>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__pin">
+
+      <div class="hero__frames" id="heroFrames">
+        <div class="hero__frame is-active" style="background-image:url('assets/images/hero-01.jpg')"></div>
+        <div class="hero__frame" style="background-image:url('assets/images/hero-02.jpg')"></div>
+        <div class="hero__frame" style="background-image:url('assets/images/hero-03.jpg')"></div>
+        <div class="hero__frame" style="background-image:url('assets/images/hero-04.jpg')"></div>
+        <div class="hero__frame" style="background-image:url('assets/images/hero-05.jpg')"></div>
+        <div class="hero__frame" style="background-image:url('assets/images/hero-06.jpg')"></div>
+        <div class="hero__frame" style="background-image:url('assets/images/hero-07.jpg')"></div>
+        <div class="hero__frame" style="background-image:url('assets/images/hero-08.jpg')"></div>
+      </div>
+
+      <div class="hero__vignette"></div>
+      <div class="hero__particles" id="heroParticles"></div>
+      <div class="hero__beams" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow" data-split>The First Hour</p>
+        <h1 class="hero__headline" data-split>Master Every<br>Second.</h1>
+        <p class="hero__copy" data-split>Cortex is forged where haute horology meets modern intelligence —
+          a single instrument, worn for a lifetime, that measures time the way it deserves to be measured.</p>
+
+        <div class="hero__ctas">
+          <a href="#reserve" class="btn btn--gold">
+            <span>Discover Cortex</span>
+          </a>
+          <a href="#intelligence" class="btn btn--outline">
+            <span>Explore Features</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CRAFTSMANSHIP ============ -->
+  <section class="craft" id="craft">
+    <div class="craft__grid">
+      <div class="craft__text">
+        <p class="eyebrow" data-reveal>01 — Craftsmanship</p>
+        <h2 class="section-title" data-reveal>Ten thousand<br>hours, one<br><em>second.</em></h2>
+        <div class="gold-rule" data-gold-reveal></div>
+        <p class="body-copy" data-reveal>Every Cortex case begins as a solid billet of 316L surgical steel,
+          hand-turned across eleven separate operations before a single circuit is set inside it. The bezel
+          is knurled by machinists trained in traditional watchmaking ateliers — because intelligence,
+          we believe, should live inside an object worthy of the wrist.</p>
+        <p class="body-copy" data-reveal>The result is a case that ages the way fine watches age: gathering
+          character, never losing precision.</p>
+      </div>
+
+      <div class="craft__image-wrap">
+        <div class="craft__image-mask" data-mask-reveal>
+          <img src="assets/images/craftsmanship.jpg" alt="Macro detail of the Cortex case bezel, dial and stitched leather strap" loading="lazy">
+        </div>
+        <div class="craft__image-frame" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="stats" id="statsRow">
+      <div class="stat">
+        <span class="stat__num" data-count="316">0</span><span class="stat__suffix">L</span>
+        <span class="stat__label">Surgical Steel</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="72">0</span><span class="stat__suffix">h</span>
+        <span class="stat__label">Battery Life</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="5">0</span><span class="stat__suffix">ATM</span>
+        <span class="stat__label">Water Resistance</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="0" data-decimal="0.02">0</span><span class="stat__suffix">mm</span>
+        <span class="stat__label">Bezel Tolerance</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INTELLIGENCE ============ -->
+  <section class="intel" id="intelligence">
+    <div class="intel__bg" aria-hidden="true"></div>
+    <div class="intel__glow" aria-hidden="true"></div>
+
+    <div class="intel__head">
+      <p class="eyebrow eyebrow--light" data-reveal>02 — Intelligence</p>
+      <h2 class="section-title section-title--light" data-reveal>An instrument that<br>reads the moment.</h2>
+    </div>
+
+    <div class="intel__stage">
+      <div class="intel__video-ring" data-reveal>
+        <video class="intel__video" muted loop playsinline preload="none"
+               poster="assets/images/poster-orbit.jpg" data-src="assets/video/orbit.mp4" aria-label="Rotating holographic interface around the Cortex watch"></video>
+        <div class="intel__ring-glow"></div>
+      </div>
+    </div>
+
+    <div class="intel__cards">
+      <article class="feature-card" data-reveal>
+        <span class="feature-card__icon">
+          <svg viewBox="0 0 40 40"><path d="M4 22c4 0 4-10 8-10s4 16 8 16 4-14 8-14 4 8 8 8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </span>
+        <h3>Neural Health Engine</h3>
+        <p>Continuous heart rhythm, oxygen and recovery analysis, interpreted in plain language — not raw numbers.</p>
+      </article>
+      <article class="feature-card" data-reveal>
+        <span class="feature-card__icon">
+          <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M20 11v9l6 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </span>
+        <h3>72-Hour Intelligence</h3>
+        <p>Three full days of always-on precision before Cortex asks to rest — longer than you ever will.</p>
+      </article>
+      <article class="feature-card" data-reveal>
+        <span class="feature-card__icon">
+          <svg viewBox="0 0 40 40"><rect x="10" y="6" width="20" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="16" y1="30" x2="24" y2="30" stroke="currentColor" stroke-width="1.4"/></svg>
+        </span>
+        <h3>Always-On Sapphire Display</h3>
+        <p>A retina-sharp dial, legible in direct sun and left permanently awake, like the hands of a real watch.</p>
+      </article>
+      <article class="feature-card" data-reveal>
+        <span class="feature-card__icon">
+          <svg viewBox="0 0 40 40"><path d="M20 4c-7 8-11 13-11 19a11 11 0 0 0 22 0c0-6-4-11-11-19z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </span>
+        <h3>Dual-Band Precision GPS</h3>
+        <p>Positioning accurate to the meter, calibrated for the same discipline we bring to timekeeping itself.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ LUXURY LIFESTYLE ============ -->
+  <section class="lifestyle" id="lifestyle">
+    <div class="lifestyle__image" style="background-image:url('assets/images/lifestyle.jpg')"></div>
+    <div class="lifestyle__scrim"></div>
+
+    <div class="lifestyle__content">
+      <p class="eyebrow eyebrow--light" data-reveal>03 — Luxury Lifestyle</p>
+      <h2 class="lifestyle__headline" data-reveal>
+        <span>Precision</span>
+        <span class="lifestyle__headline-offset">is a</span>
+        <span><em>quiet</em> luxury.</span>
+      </h2>
+
+      <blockquote class="floating-quote" data-float>
+        “A watch should not compete for attention. It should simply be correct — in every second, in every room.”
+      </blockquote>
+
+      <a href="#reserve" class="btn btn--outline btn--light">
+        <span>Own the Moment</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ FINALE / CLOSING CTA ============ -->
+  <section class="finale" id="reserve">
+    <video class="finale__video" muted loop playsinline preload="none"
+           poster="assets/images/poster-finale.jpg" data-src="assets/video/finale.mp4" aria-hidden="true"></video>
+    <div class="finale__scrim"></div>
+    <div class="finale__content">
+      <p class="eyebrow eyebrow--light" data-reveal>From Darkness, Mastery</p>
+      <h2 class="finale__headline" data-reveal>Every second<br>starts here.</h2>
+      <p class="body-copy body-copy--light" data-reveal>Cortex is made in limited series and fitted to order.
+        Reserve yours before the current run closes.</p>
+      <a href="#" class="btn btn--gold btn--large" data-reveal>
+        <span>Reserve Your Cortex</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="site-footer__top">
+    <a href="#top" class="logo logo--footer" aria-label="Cortex — home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1"/><line x1="16" y1="16" x2="16" y2="6" stroke="currentColor" stroke-width="1"/><line x1="16" y1="16" x2="22" y2="16" stroke="currentColor" stroke-width="1"/></svg>
+      </span>
+      <span class="logo__word"><span>C</span><span>O</span><span>R</span><span>T</span><span>E</span><span>X</span></span>
+    </a>
+
+    <div class="site-footer__cols">
+      <div class="footer-col">
+        <h4>Collection</h4>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#intelligence">Intelligence</a>
+        <a href="#lifestyle">Lifestyle</a>
+      </div>
+      <div class="footer-col">
+        <h4>Ownership</h4>
+        <a href="#reserve">Reserve</a>
+        <a href="#">Care &amp; Warranty</a>
+        <a href="#">Find a Boutique</a>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <a href="#">Journal</a>
+        <a href="#">Contact</a>
+        <a href="#">Careers</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="gold-rule gold-rule--footer" aria-hidden="true"></div>
+
+  <div class="site-footer__bottom">
+    <span>© 2026 Cortex. All instruments final.</span>
+    <span class="site-footer__tagline">Master Every Second.</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
